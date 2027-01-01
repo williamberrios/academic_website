@@ -6,27 +6,28 @@ description = "Press and media features."
 title = "Peruvian engineers from Google DeepMind, Perplexity, and Nvidia return to Lima to connect with local talent"
 subtitle = "El Comercio Newspaper - Peru"
 date = "2026"
-content = "Coverage of Silicon Valley @ Peru, an initiative with Startupeable bringing together Peruvian engineers from Google DeepMind, Perplexity, and Nvidia to mentor and connect with local tech talent in Lima."
+content = "Coverage of Silicon Valley @ Peru, an initiative with Startupeable featuring William Berrios (Google DeepMind) alongside Peruvian engineers from Perplexity and Nvidia to mentor and connect with local tech talent in Lima."
 link = "https://elcomercio.pe/economia/peru/ingenieros-peruanos-de-google-deepmind-perplexity-y-nvidia-regresan-a-lima-para-conectar-con-el-talento-local-noticia/"
 
 [[items]]
 title = "Blueprint #04 with William Berrios (Google DeepMind)"
 subtitle = "UTEC Ventures - Lima, Peru"
 date = "2026"
-content = "Featured speaker session hosted by UTEC Ventures in Barranco, Lima, discussing AI post-training, model evaluations, and frontier engineering at Google DeepMind and Contextual AI."
+content = "Featured speaker session with William Berrios hosted by UTEC Ventures in Barranco, Lima, discussing AI post-training, model evaluations, and frontier engineering at Google DeepMind and Contextual AI."
 link = "https://luma.com/s9zykzck"
 
 [[items]]
 title = "The challenges of AI: Interview with William Berrios, Google DeepMind Engineer"
 subtitle = "Encuentro con la Ciencia (Modesto Montoya) - YouTube"
 date = "2026"
-content = "Interview discussing the challenges of artificial intelligence, his journey from Peru's National University of Engineering (UNI) to MIT, Contextual AI, and Google DeepMind, and the future of AI in Peru."
+content = "Interview with William Berrios discussing the challenges of artificial intelligence, his journey from Peru's National University of Engineering (UNI) to MIT, Contextual AI, and Google DeepMind, and the future of AI in Peru."
 link = "https://www.youtube.com/watch?v=ZrXvfk3iMfY"
 
 [[items]]
 title = "Contextual AI overcomes Gen AI hallucinations with Llama models on Google Cloud"
 subtitle = "Google Cloud & Meta"
 date = "2025"
+content = "Google Cloud case study featuring William Berrios on how Contextual AI used Llama models and reinforcement learning on Google Cloud to build its Grounded Language Model."
 link = "https://cloud.google.com/customers/contextualai"
 
 
@@ -41,19 +42,19 @@ link = "https://larepublica.pe/historias-estados-unidos/2025/07/27/peruano-egres
 title = "Contextual AI's new AI model crushes GPT-4o in accuracy — here's why it matters"
 subtitle = "VentureBeat"
 date = "2025"
-content = "VentureBeat coverage of Contextual AI's language model achieving state-of-the-art factuality, outperforming GPT-4o in accuracy benchmarks."
+content = "VentureBeat coverage of Contextual AI's grounded language model—which William Berrios helped build as a founding engineer—achieving state-of-the-art factuality and outperforming GPT-4o in accuracy benchmarks."
 link = "https://venturebeat.com/ai/contextual-ais-new-ai-model-crushes-gpt-4o-in-accuracy-heres-why-it-matters"
 
 [[items]]
 title = "Making LLMs Multi-Modal without Fine-Tuning"
 subtitle = "Chai Time Data Science YouTube channel"
 date = "2023"
-content = "Interview discussing the LENS framework for enabling language models to process visual information without requiring fine-tuning."
+content = "Interview with William Berrios discussing LENS, the framework he first-authored for enabling language models to process visual information without requiring fine-tuning."
 link = "https://www.youtube.com/watch?v=88uHdoijUHQ"
 
 [[items]]
 title = "Promoting national talent: The case of the students from the National University of Engineering, winners of the Data Science Challenge"
 subtitle = "Ministry of Education of Peru"
 date = "2021"
-content = "Recognition by Peru's Ministry of Education of UNI students who won the first Data Science Challenge, competing among 100 participants from Chile, Colombia, Mexico, and Peru."
+content = "Recognition by Peru's Ministry of Education of William Berrios and fellow UNI students who won the first Data Science Challenge, competing among 100 participants from Chile, Colombia, Mexico, and Peru."
 link = "https://www.minedu.gob.pe/conectados/pdf/cursos/webinars/2021/20-de-agosto-2021-promoviendo-el-talento-nacional.pdf"
