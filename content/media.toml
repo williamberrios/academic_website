@@ -2,6 +2,26 @@ type = "card"
 title = "Media Coverage"
 description = "Press and media features."
 
+[[items]]
+title = "Peruvian engineers from Google DeepMind, Perplexity, and Nvidia return to Lima to connect with local talent"
+subtitle = "El Comercio Newspaper - Peru"
+date = "2026"
+content = "Coverage of Silicon Valley @ Peru, an initiative with Startupeable bringing together Peruvian engineers from Google DeepMind, Perplexity, and Nvidia to mentor and connect with local tech talent in Lima."
+link = "https://elcomercio.pe/economia/peru/ingenieros-peruanos-de-google-deepmind-perplexity-y-nvidia-regresan-a-lima-para-conectar-con-el-talento-local-noticia/"
+
+[[items]]
+title = "Blueprint #04 with William Berrios (Google DeepMind)"
+subtitle = "UTEC Ventures - Lima, Peru"
+date = "2026"
+content = "Featured speaker session hosted by UTEC Ventures in Barranco, Lima, discussing AI post-training, model evaluations, and frontier engineering at Google DeepMind and Contextual AI."
+link = "https://luma.com/s9zykzck"
+
+[[items]]
+title = "The challenges of AI: Interview with William Berrios, Google DeepMind Engineer"
+subtitle = "Encuentro con la Ciencia (Modesto Montoya) - YouTube"
+date = "2026"
+content = "Interview discussing the challenges of artificial intelligence, his journey from Peru's National University of Engineering (UNI) to MIT, Contextual AI, and Google DeepMind, and the future of AI in Peru."
+link = "https://www.youtube.com/watch?v=ZrXvfk3iMfY"
 
 [[items]]
 title = "Contextual AI overcomes Gen AI hallucinations with Llama models on Google Cloud"
